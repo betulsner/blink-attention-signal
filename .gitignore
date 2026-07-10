@@ -7,6 +7,9 @@ videos/*.mkv
 # Model file — auto-downloaded by the notebook on first run
 *.task
 
+# Private build/strategy notes — keep local, do not publish
+notebook_build_guide.md
+
 # Python / Jupyter cruft
 __pycache__/
 .ipynb_checkpoints/
