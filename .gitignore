@@ -1,0 +1,17 @@
+# Raw video stays local — we publish only the extracted numbers
+videos/*.mp4
+videos/*.mov
+videos/*.avi
+videos/*.mkv
+
+# Model file — auto-downloaded by the notebook on first run
+*.task
+
+# Python / Jupyter cruft
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+
+# Keep: ear_signals.csv (the committed signal), videos/.gitkeep
+!videos/.gitkeep
